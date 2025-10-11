@@ -29,7 +29,7 @@ First, clone or create the project directory with the files provided. Update the
 
 ```bash
 # Edit go.mod and replace:
-# module github.com/davealexenglish/projectShell
+# module github.com/davealexenglish/goTools
 # with your actual repository path
 ```
 
@@ -172,7 +172,7 @@ package main
 
 import (
     "fmt"
-    "github.com/davealexenglish/projectShell/pkg/user"
+    "github.com/davealexenglish/goTools/pkg/user"
 )
 
 func main() {

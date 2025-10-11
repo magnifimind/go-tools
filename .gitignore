@@ -49,3 +49,4 @@ coverage.html
 # Temporary files
 tmp/
 temp/
+/goTools

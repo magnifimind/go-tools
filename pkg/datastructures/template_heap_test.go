@@ -1,4 +1,4 @@
-package main
+package datastructures
 
 import (
 	"container/heap"
@@ -6,14 +6,13 @@ import (
 	"testing"
 )
 
-// Task is our custom data structure.
-type Task struct {
-	Name     string
-	Priority int
-}
-
 func TestPriorityHeap(t *testing.T) {
-	taskMinHeap := New[Task](func(a, b Task) bool {
+	type Task struct {
+		Name     string
+		Priority int
+	}
+
+	taskMinHeap := HeapNew[Task](func(a, b Task) bool {
 		return a.Priority < b.Priority
 	})
 	heap.Init(taskMinHeap) // Initialize the heap
@@ -27,7 +26,7 @@ func TestPriorityHeap(t *testing.T) {
 	assert.Equal(t, Task{Name: "Deploy to production", Priority: 2}, taskMinHeap.PopItem())
 	assert.Equal(t, Task{Name: "Write documentation", Priority: 4}, taskMinHeap.PopItem())
 
-	taskMaxHeap := New[Task](func(a, b Task) bool {
+	taskMaxHeap := HeapNew[Task](func(a, b Task) bool {
 		return a.Priority > b.Priority
 	})
 	heap.Init(taskMaxHeap)

@@ -1,4 +1,4 @@
-package main
+package datastructures
 
 import (
 	"container/heap"
@@ -11,7 +11,7 @@ type Heap[T any] struct {
 	less  func(a, b T) bool
 }
 
-func New[T any](less func(a, b T) bool) *Heap[T] {
+func HeapNew[T any](less func(a, b T) bool) *Heap[T] {
 	return &Heap[T]{
 		less: less,
 	}

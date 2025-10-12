@@ -5,7 +5,7 @@ type Set[T comparable] struct {
 }
 
 // New creates and returns a new Set.
-func SetNew[T comparable]() *Set[T] {
+func NewSet[T comparable]() *Set[T] {
 	return &Set[T]{
 		items: make(map[T]struct{}),
 	}
@@ -52,7 +52,7 @@ func (s *Set[T]) IsEmpty() bool {
 }
 
 func (s *Set[T]) Union(other *Set[T]) *Set[T] {
-	result := SetNew[T]()
+	result := NewSet[T]()
 	for item := range s.items {
 		result.Add(item)
 	}
@@ -63,7 +63,7 @@ func (s *Set[T]) Union(other *Set[T]) *Set[T] {
 }
 
 func (s *Set[T]) Intersection(other *Set[T]) *Set[T] {
-	result := SetNew[T]()
+	result := NewSet[T]()
 	for item := range s.items {
 		if other.Contains(item) {
 			result.Add(item)
@@ -73,7 +73,7 @@ func (s *Set[T]) Intersection(other *Set[T]) *Set[T] {
 }
 
 func (s *Set[T]) Difference(other *Set[T]) *Set[T] {
-	result := SetNew[T]()
+	result := NewSet[T]()
 	for item := range s.items {
 		if !other.Contains(item) {
 			result.Add(item)

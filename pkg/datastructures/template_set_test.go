@@ -6,7 +6,7 @@ import (
 )
 
 func TestSetAddRemove(t *testing.T) {
-	intSet := SetNew[int]()
+	intSet := NewSet[int]()
 	intSet.Add(1)
 	intSet.Add(2)
 	intSet.Add(2) // Adding a duplicate has no effect
@@ -20,7 +20,7 @@ func TestSetAddRemove(t *testing.T) {
 }
 
 func TestSetElements(t *testing.T) {
-	strSet := SetNew[string]()
+	strSet := NewSet[string]()
 	strSet.Add("apple")
 	strSet.Add("banana")
 	strSet.Add("cherry")
@@ -33,7 +33,7 @@ func TestSetElements(t *testing.T) {
 }
 
 func TestSetClearIsEmpty(t *testing.T) {
-	set := SetNew[int]()
+	set := NewSet[int]()
 	assert.True(t, set.IsEmpty())
 	set.Add(1)
 	assert.False(t, set.IsEmpty())
@@ -42,11 +42,11 @@ func TestSetClearIsEmpty(t *testing.T) {
 }
 
 func TestSetUnion(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
-	setB := SetNew[int]()
+	setB := NewSet[int]()
 	setB.Add(2)
 	setB.Add(3)
 
@@ -62,7 +62,7 @@ func TestSetWithCustomType(t *testing.T) {
 		X, Y int
 	}
 
-	pointSet := SetNew[Point]()
+	pointSet := NewSet[Point]()
 	pointSet.Add(Point{X: 1, Y: 2})
 	pointSet.Add(Point{X: 3, Y: 4})
 	pointSet.Add(Point{X: 1, Y: 2}) // Duplicate
@@ -74,12 +74,12 @@ func TestSetWithCustomType(t *testing.T) {
 }
 
 func TestSetIntersection(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 	setA.Add(3)
 
-	setB := SetNew[int]()
+	setB := NewSet[int]()
 	setB.Add(2)
 	setB.Add(3)
 	setB.Add(4)
@@ -93,12 +93,12 @@ func TestSetIntersection(t *testing.T) {
 }
 
 func TestSetDifference(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 	setA.Add(3)
 
-	setB := SetNew[int]()
+	setB := NewSet[int]()
 	setB.Add(2)
 	setB.Add(4)
 
@@ -111,11 +111,11 @@ func TestSetDifference(t *testing.T) {
 }
 
 func TestSetDifferenceEmpty(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
-	setB := SetNew[int]() // Empty set
+	setB := NewSet[int]() // Empty set
 
 	differenceSet := setA.Difference(setB)
 	assert.Equal(t, 2, differenceSet.Size())
@@ -124,11 +124,11 @@ func TestSetDifferenceEmpty(t *testing.T) {
 }
 
 func TestSetUnionWithEmpty(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
-	setB := SetNew[int]() // Empty set
+	setB := NewSet[int]() // Empty set
 
 	unionSet := setA.Union(setB)
 	assert.Equal(t, 2, unionSet.Size())
@@ -137,18 +137,18 @@ func TestSetUnionWithEmpty(t *testing.T) {
 }
 
 func TestSetIntersectionWithEmpty(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
-	setB := SetNew[int]() // Empty set
+	setB := NewSet[int]() // Empty set
 
 	intersectionSet := setA.Intersection(setB)
 	assert.Equal(t, 0, intersectionSet.Size())
 }
 
 func TestSetUnionWithItself(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
@@ -159,7 +159,7 @@ func TestSetUnionWithItself(t *testing.T) {
 }
 
 func TestSetIntersectionWithItself(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
@@ -170,7 +170,7 @@ func TestSetIntersectionWithItself(t *testing.T) {
 }
 
 func TestSetDifferenceWithItself(t *testing.T) {
-	setA := SetNew[int]()
+	setA := NewSet[int]()
 	setA.Add(1)
 	setA.Add(2)
 
@@ -184,7 +184,7 @@ func TestSetAddRemoveCustomType(t *testing.T) {
 		Age  int
 	}
 
-	personSet := SetNew[Person]()
+	personSet := NewSet[Person]()
 	alice := Person{Name: "Alice", Age: 30}
 	bob := Person{Name: "Bob", Age: 25}
 

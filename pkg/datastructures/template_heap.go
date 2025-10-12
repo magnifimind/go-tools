@@ -11,7 +11,7 @@ type Heap[T any] struct {
 	less  func(a, b T) bool
 }
 
-func HeapNew[T any](less func(a, b T) bool) *Heap[T] {
+func NewHeap[T any](less func(a, b T) bool) *Heap[T] {
 	return &Heap[T]{
 		less: less,
 	}
@@ -30,3 +30,4 @@ func (h *Heap[T]) Pop() any {
 func (h *Heap[T]) PushItem(item T) { heap.Push(h, item) }
 func (h *Heap[T]) PopItem() T      { return heap.Pop(h).(T) }
 func (h *Heap[T]) Size() int       { return len(h.items) }
+func (h *Heap[T]) IsEmpty() bool   { return len(h.items) == 0 }

@@ -2,6 +2,8 @@
 
 A command-line utility for common development tasks with smart ignore pattern support.
 
+Built with modern development tools including [Claude Code](https://claude.com/claude-code).
+
 ## Features
 
 - **Smart Find**: Like the Unix `find` command but respects `.gitignore`-style ignore patterns

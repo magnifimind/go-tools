@@ -1,0 +1,30 @@
+# Minimal .gt configuration example
+# Good starting point for any project type
+
+# Version control
+.git/
+
+# Common IDE/editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Common build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.dll
+dist/
+build/
+target/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/

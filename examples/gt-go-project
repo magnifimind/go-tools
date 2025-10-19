@@ -1,0 +1,49 @@
+# Example .gt configuration for Go projects
+# Place this file in your project root as .gt or in your home directory as ~/.gt
+
+# Version control
+.git/
+.gitignore
+
+# Build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/gt
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test coverage
+coverage.out
+coverage.html
+*.coverprofile
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log
+
+# Documentation builds
+docs/_build/
+site/
+
+# Example/demo binaries
+examples/*/bin/

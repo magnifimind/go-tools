@@ -15,7 +15,25 @@ Built with modern development tools including [Claude Code](https://claude.com/c
 
 ## Installation
 
+### Option 1: Install via `go install` (Recommended)
+
 ```bash
+go install github.com/magnifimind/go-tools/gt@latest
+```
+
+This will install the latest version of `gt` to your `$GOPATH/bin` directory. Make sure `$GOPATH/bin` is in your `PATH`.
+
+To install a specific version:
+
+```bash
+go install github.com/magnifimind/go-tools/gt@v0.1.0
+```
+
+### Option 2: Build from Source
+
+```bash
+git clone https://github.com/magnifimind/go-tools.git
+cd go-tools
 go build -o gt
 ```
 

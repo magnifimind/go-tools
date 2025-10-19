@@ -19,7 +19,7 @@ Thank you for your interest in contributing to gt! We welcome contributions from
 
 ### Setting Up Your Environment
 
-Ensure you have Go installed (version 1.21 or later recommended):
+Ensure you have Go installed (version 1.22 or later required):
 
 ```bash
 go version

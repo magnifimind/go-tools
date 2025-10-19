@@ -15,7 +15,36 @@ Built with modern development tools including [Claude Code](https://claude.com/c
 
 ## Installation
 
-### Option 1: Install via `go install` (Recommended)
+### Option 1: Download Pre-built Binary (Easiest)
+
+Download the latest release for your platform from the [Releases page](https://github.com/magnifimind/go-tools/releases).
+
+**Available platforms:**
+- Linux (amd64, arm64, arm v7, 386)
+- macOS (Intel and Apple Silicon)
+- Windows (amd64, arm64, 386)
+- FreeBSD (amd64, arm64)
+
+**Installation steps:**
+
+1. Download the appropriate archive for your system
+2. Extract the archive:
+   ```bash
+   # Linux/macOS
+   tar xzf gt-v0.1.0-linux-amd64.tar.gz
+
+   # Windows (PowerShell)
+   Expand-Archive gt-v0.1.0-windows-amd64.zip
+   ```
+3. Move the binary to your PATH:
+   ```bash
+   # Linux/macOS
+   sudo mv gt /usr/local/bin/
+
+   # Windows: Move gt.exe to a directory in your PATH
+   ```
+
+### Option 2: Install via `go install` (Recommended for Go users)
 
 ```bash
 go install github.com/magnifimind/go-tools/gt@latest
@@ -29,7 +58,7 @@ To install a specific version:
 go install github.com/magnifimind/go-tools/gt@v0.1.0
 ```
 
-### Option 2: Build from Source
+### Option 3: Build from Source
 
 ```bash
 git clone https://github.com/magnifimind/go-tools.git

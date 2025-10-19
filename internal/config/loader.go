@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/magnifimind/go-utilities/gt/internal/ignore"
+	"github.com/magnifimind/go-tools/gt/internal/ignore"
 )
 
 const (

@@ -3,7 +3,7 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/magnifimind/go-utilities/gt/cmd/find"
+	"github.com/magnifimind/go-tools/gt/cmd/find"
 	"github.com/spf13/cobra"
 )
 

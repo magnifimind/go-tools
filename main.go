@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/magnifimind/go-utilities/gt/cmd"
+	"github.com/magnifimind/go-tools/gt/cmd"
 )
 
 const version = "0.1.0"

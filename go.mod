@@ -1,4 +1,4 @@
-module github.com/magnifimind/go-utilities/gt
+module github.com/magnifimind/go-tools/gt
 
 go 1.25.2
 

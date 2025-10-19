@@ -2,6 +2,12 @@
 
 A command-line utility for common development tasks with smart ignore pattern support.
 
+![David Alexander English](doc-images/david-english.jpg)
+
+![David Alexander English](doc-images/magnifiMind.jpg)
+
+*David Alexander English IS magnifimind!*
+
 Built with modern development tools including [Claude Code](https://claude.com/claude-code).
 
 ## Features

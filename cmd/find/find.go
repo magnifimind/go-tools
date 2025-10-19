@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/magnifimind/go-utilities/gt/internal/config"
+	"github.com/magnifimind/go-tools/gt/internal/config"
 	"github.com/spf13/cobra"
 )
 
